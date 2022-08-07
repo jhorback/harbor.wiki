@@ -36,17 +36,6 @@ The document type will determine the element to add, then the uid will be provid
 * /poems/{pid}
 
 
-## Document Standard Fields
-* uid - combined documentType and pid, e.g. doc/home, album/june-overcast
-* documentType - doc|song|album|poem|etc.
-* pid - a tokenized version of the Title
-* title
-* thumb (support multiple sizes?)
-* thumbDescription (thumbNote)
-
-## Potential Features
-* Set thumb - any image in a document could be set as the thumb
-
 
 
 
