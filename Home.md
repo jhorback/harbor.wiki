@@ -1,13 +1,6 @@
 # Notes for Initial Strategy
 
 
-## Initial Document Types
-* Document (doc/docs) - Allows all document types to be added
-* Album (album/albums) - Text (text), Album Art (Image), Release Date (custom), Songs (song-list)
-* Song (song/songs) - Description (text), Audio (audio), Lyrics (text), Release Date (custom)
-* Poetry (poetry/poetry)
-* Poem (poem/poems) - Image (image), Poem (text)
-
 
 
 
