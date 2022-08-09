@@ -1,27 +1,13 @@
 # Tasks Breakdown
 
 
-## Unit testing
-Enable unit testing (jest?)
 
+## Content Types
 
-## Update DOMX packages
-After the series of dependency updates each package patch version should be updated.
+* Text
+* Image
+* Audio - 
+* Grid (thumb views of a collection of document links)
+* Song - link to song document
+* SongList - links to a list of songs
 
-
-## Firebase project creation
-Create the harbor-dev firebase project
-
-
-## Firebase configuration (hb-config)
-
-
-## Firebase authentication (hb-session)
-
-
-## Wireframes
-Figma wireframes
-
-
-## Thumbnails
-Set thumb - any image in a document could be set as the thumb

@@ -21,12 +21,12 @@ Proposed document structures.
 ## documents collection
 ```js
 [{
-    // combined documentType and pid
+    // combined doctype and pid
     // e.g. doc:home, album/june-overcast
     uid: "album:june-overcast",
 
     // doc|song|album|poem|etc.
-    documentType: "album",
+    doctype: "album",
 
     // a tokenized version of the Title
     pid: "june-overcast",
@@ -53,7 +53,7 @@ Proposed document structures.
     app: {
         rootDocument: {
             uid: "doc:home",
-            documentType: "doc",
+            doctype: "doc",
             documentRef: "docs/doc:home"            
         }
     }
