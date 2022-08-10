@@ -33,17 +33,48 @@ Proposed document structures.
 
     title: "June Overcast",
 
+    showTitle: true,
+
+    subtitle: "",
+
+    showSubtitle: true,
+
     // need to define
     // how this works with storage
     thumb: {
+        photoURL: "",
+        useSubtitleAsDescription: true,
         description: ""
     },
 
+    dateCreated: "<date>",
+    dateUpdated: "<date>",
     author: {
         userRef: "users/<uid>",
         displayName: "John Horback",
         photoURL: "<url>"
     }
+}]
+```
+
+## media collection
+This is just a guess until research is done on this.
+```js
+[{
+    uid: "<uid>",
+    dateUploaded: "<date>",
+    owner: {
+        userRef: "users/<uid>"
+    },
+    type: "image|audio",
+    name: "",
+    description: "",
+    // for audio
+    audioURL: "",
+    // for image
+    smallURL: "",
+    mediumURL: "",
+    largeURL: ""
 }]
 ```
 

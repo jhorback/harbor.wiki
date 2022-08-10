@@ -3,20 +3,20 @@
 
 ## Order of Development
 * hb-doc
+* Edit document mode
+  * Can change the subtitle but not the title (separate feature since it could mess up linking)
+  * Should show title, subtitle, and visibility settings for each
+  * Document edit mode toggle
+  * Is Visible switch in section below the document (will also house the thumbnail)
+  * Document visibility behavior - hide from searches, if navigating to a private document, it would be a 404? Any linked documents will appear without linking to the document but they would remain visible in the parent document.
 * hb-text-content
 * hb-image-content
+  * Need research on file storage on how this works
 * Thumbnails (hb-doc-settings?)
-
-
-## Document Settings (hb-doc-settings)
-Thumbnail and thumbnail description
-Visibility - public? - How to create a section of the sight that is not visible?
-    If private, does not show up in searches and if navigating to the document it shows that the doc is not published yet.
-    What about if the document is part of a list? Each list/grid should hide it? Then how to make all public at once?
-    Visibility is likely a whole separate feature than
-Document Title
-What other common settings could be here?
-
+  * In the document settings, shows the thumbnail.
+  * Clicking it shows a dialog with the thumbnail and then of all images in the document.
+  * Selecting the image will change the thumbnail.
+  * Thumbnail description can be text or an option to use the subtitle.
 
 
 
@@ -25,7 +25,7 @@ What other common settings could be here?
 * Image (hb-image-content)
 * Grid (thumb views of a collection of document links)
 * Audio (hb-audio-content)
-* SongLink - link to song document
+* SongLink - link to song document; may have different display settings
 * SongList - links to a list of songs
 * YouTube (hb-youtube-content)
 * YouTubeList (hb-youtube-list-content)
@@ -38,3 +38,49 @@ What other common settings could be here?
 * Poetry (hb-poetry-doc - poetry/poetry) - Description, Poem(s)
 * Poem (hb-poem-doc - poem/poems) - Image (image), Poem (text)
 
+
+
+## Image Content Type (hb-image-content)
+On hover, provides tools for
+    Size: small, medium, large
+    Set as thumbnail
+
+
+
+
+## Audio Content Type
+Just audio and audio player - no image association.
+
+## Site Search
+Provides filters for:
+* text search
+* type
+* author
+
+Sort by new->old old->new
+
+
+## Account Documents
+Provides filters for:
+* text search
+* type
+* author (if site admin)
+
+Sort by new->old old->new
+
+## Account Content
+Provides filters for:
+* text search
+* type
+* author (if site admin)
+
+Sort by new->old old->new
+
+
+## Other Features
+* About Page - contains version and changelog.md
+* Light/Dark theme switch
+* Publish to different domains
+  * Themes
+  * Site Name
+  * How to publish?
