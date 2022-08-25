@@ -1,5 +1,33 @@
 # Tasks Breakdown
 
+## Expected Elements
+For naming and categorization purposes
+* app/hb-about-page
+* app/hb-profile-page
+* app/hb-profile-docs-tab
+* app/hb-profile-content-tab
+* app/hb-profile-users-tab
+* app/hb-profile-admin-tab
+
+### Folders
+* app - application pages
+* common - common components
+* layout - common layout components
+* documents
+* content
+
+
+
+
+### Suffixes
+* -page suffix is for pages
+* -tab is for tab content?
+* -doc is for document types
+* -content is for content types
+
+
+
+
 
 ## Order of Development
 * hb-doc
