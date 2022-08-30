@@ -1,13 +1,15 @@
 # Tasks Breakdown
 
+
+Create a routing ticket.
+How to start on that?
+
+
 ## Expected Elements
-For naming and categorization purposes
-* app/hb-about-page
-* app/hb-profile-page
-* app/hb-profile-docs-tab
-* app/hb-profile-content-tab
-* app/hb-profile-users-tab
-* app/hb-profile-admin-tab
+**Tabs**
+These will have to wait until routing gets set up.
+
+
 
 ### Folders
 * app - application pages
@@ -15,8 +17,6 @@ For naming and categorization purposes
 * layout - common layout components
 * documents
 * content
-
-
 
 
 ### Suffixes

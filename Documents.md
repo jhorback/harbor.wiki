@@ -85,6 +85,7 @@ This is just a guess until research is done on this.
         rootDocument: {
             uid: "doc:home",
             doctype: "doc",
+            pid: "home",
             documentRef: "docs/doc:home"            
         }
     }
