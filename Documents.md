@@ -4,17 +4,13 @@ Proposed document structures.
 ## users collection
 ```js
 [{
-    uid: "<uid>",
-    displayName: "John Horback"
-    email: "jhorback@gmail.com",
-    photoURL: "<url>",
-    providerDisplayName: "John Horback"
+    uid: "<uid>", // from provider
+    displayName: "John Horback", // from provider
+    email: "jhorback@gmail.com", // from provider
+    photoURL: "<url>", // from provider
     firstLogin: "<date>",
     lastLogin: "<date>",
-    permissions: {
-        isAuthor: true,
-        isSystemAdmin: true
-    }
+    role: "USER_ADMIN|AUTHOR|SITE_ADMIN|NONE"
 }]
 ```
 
@@ -22,11 +18,11 @@ Proposed document structures.
 ```js
 [{
     // combined doctype and pid
-    // e.g. doc:home, album/june-overcast
+    // e.g. doc:home, album:june-overcast
     uid: "album:june-overcast",
 
     // doc|song|album|poem|etc.
-    doctype: "album",
+    docType: "album",
 
     // a tokenized version of the Title
     pid: "june-overcast",
@@ -39,13 +35,9 @@ Proposed document structures.
 
     showSubtitle: true,
 
-    // need to define
-    // how this works with storage
-    thumb: {
-        photoURL: "",
-        useSubtitleAsDescription: true,
-        description: ""
-    },
+    thumbUrl: "",
+    thumbDescription: "",
+    useSubtitleAsThumbDescription: true,
 
     dateCreated: "<date>",
     dateUpdated: "<date>",
@@ -82,9 +74,9 @@ This is just a guess until research is done on this.
 ```js
 {
     app: {
-        rootDocument: {
+        homePage: {
             uid: "doc:home",
-            doctype: "doc",
+            docType: "doc",
             pid: "home",
             documentRef: "docs/doc:home"            
         }

@@ -1,0 +1,32 @@
+# Document Types
+
+
+
+## Content Types
+| Type        | Element                 | Status   | Description |
+|---          |---                      |---       |--- |
+| Text        | hb-text-content         | ON BOARD |    |
+| Image       | hb-image-content        | ON BOARD |    |
+| Grid        | hb-grid-content         |          | Thumb views of a collection of document links |
+| Audio       | hb-audio-content        |          |    |
+| SongLink    | hb-song-link-content    |          | Link to a song document; may have different display settings   |
+| SongList    | hb-song-list-content    |          | Links to a list of songs |
+| YouTube     | hb-youtube-content      |          |    |
+| YouTubeList | hb-youtube-list-content |          |    |
+
+
+## Document Types
+| Type        | Element                 | Status   | Description |
+|---          |---                      |---       |--- |
+| Document    | hb-doc-page             | ON BOARD | Allows all document types to be added   |
+| Album       | hb-album-page           |          | Text (text), Album Art (Image), Release Date (custom), Songs (song-list)   |
+| Song        | hb-song-page            |         | Description (text), Audio (audio), Lyrics (text), Release Date (custom)   |
+| Poetry      | hb-poetry-page          |         | Description (test), Poem(s)   |
+| Poem        | hb-poem-page            |         | Image (image), Poem (text)    |
+
+
+
+## Notes & Descriptions
+
+### Audio Content Type
+Just audio and audio player - no image association.
