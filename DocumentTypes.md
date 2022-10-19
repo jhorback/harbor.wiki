@@ -7,6 +7,7 @@
 |---          |---                      |---       |--- |
 | Text        | hb-text-content         | ON BOARD |    |
 | Image       | hb-image-content        | ON BOARD |    |
+| DocLink     | hb-doc-link-content     | ON BOARD |    |
 | Grid        | hb-grid-content         |          | Thumb views of a collection of document links |
 | Audio       | hb-audio-content        |          |    |
 | SongLink    | hb-song-link-content    |          | Link to a song document; may have different display settings   |

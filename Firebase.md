@@ -51,7 +51,11 @@ For Authentication
   * https://console.firebase.google.com/project/habor-dev/authentication/settings
 
 
-  
+For Tinymce
+* Add the domain to tinymce
+https://www.tiny.cloud/tinymce/
+
+
 
 ## Resources
 * Web setup - https://firebase.google.com/docs/web/setup
