@@ -7,13 +7,13 @@
 |---          |---                      |---       |--- |
 | Text        | hb-text-content         | ON BOARD |    |
 | Image       | hb-image-content        | ON BOARD |    |
-| DocLink     | hb-page-link-content    | ON BOARD |    |
+| PageLink    | hb-page-link-content    | ON BOARD |    |
 | PageList    | hb-page-list-content    |          | Thumb views of a collection of document links |
 | ImageGallery| hb-image-gallery-content|          |    |
-| PageMenu    | hb-page-menu-content    |          |    |
-| Audio       | hb-audio-content        |          |    |
-| SongLink    | hb-song-link-content    |          | Link to a song document; may have different display settings   |
-| SongList    | hb-song-list-content    |          | Links to a list of songs |
+| PageMenu    | hb-page-menu-content    | ???      | Not needed   |
+| Audio       | hb-audio-content        | +v1      |    |
+| SongLink    | hb-song-link-content    | +v1      | Link to a song document; may have different display settings   |
+| SongList    | hb-song-list-content    | +v1      | Links to a list of songs |
 | YouTube     | hb-youtube-content      |          |    |
 | YouTubeList | hb-youtube-list-content |          |    |
 
