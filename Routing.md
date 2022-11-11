@@ -8,12 +8,13 @@
   * /profile/content
   * /profile/users
   * /profile/admin
-* /about - release information - change md
-* /search
-
+* /app/about - release information - change md
 
 
 ## Document Routing
+Changing this to be any route the user selects when creating a page
+* /my-page/my-sub-page
+
 The document type will determine the element to add, then the uid will be provided for the instance to load.
 * /songs/{pid}
 * /docs/{pid}
@@ -31,7 +32,7 @@ The document type will determine the element to add, then the uid will be provid
   element="hb-home"
 ></domx-route>
 <domx-route
-  pattern="/about"
+  pattern="/app/about"
   element="hb-about-page"
 ></domx-route>
 <domx-route
@@ -39,7 +40,7 @@ The document type will determine the element to add, then the uid will be provid
   element="hb-profile-page"
 ></domx-route>
 <domx-route
-  pattern="/docs/:pid"
+  pattern=":pid"
   element="hb-doc-page"
 ></domx-route>
 <domx-route
